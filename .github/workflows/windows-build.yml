@@ -1,0 +1,46 @@
+name: Windows build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    tags: ['v*']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    if: github.event.repository.private == true
+    runs-on: windows-2022
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Check Chinese installer language
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\Languages\ChineseSimplified.isl")) {
+            choco upgrade innosetup -y --no-progress
+            if ($LASTEXITCODE -ne 0) {throw 'Inno Setup'}
+          }
+      - run: ./scripts/release.ps1
+        shell: pwsh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-build-tests
+          path: reports/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-x64
+          path: release/
+          if-no-files-found: error
+          retention-days: 14
+  smoke:
+    needs: build
+    uses: ./.github/workflows/windows-smoke-test.yml

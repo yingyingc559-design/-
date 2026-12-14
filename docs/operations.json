@@ -1,0 +1,242 @@
+{
+  "version": "1.0.0b1",
+  "contract": "RA/1.0",
+  "core": {
+    "backup.create": {
+      "request_id": true,
+      "handler": "ra_core.backup.create"
+    },
+    "backup.restore": {
+      "request_id": true,
+      "handler": "ra_core.backup.restore"
+    },
+    "backup.verify": {
+      "request_id": false,
+      "handler": "ra_core.backup.verify"
+    },
+    "citation.list": {
+      "request_id": false,
+      "handler": "ra_core.documents.bookmarks"
+    },
+    "citation.resolve": {
+      "request_id": false,
+      "handler": "ra_core.documents.resolve"
+    },
+    "citation.save": {
+      "request_id": true,
+      "handler": "ra_core.documents.save_citation"
+    },
+    "dictionary.list": {
+      "request_id": false,
+      "handler": "ra_core.search.words"
+    },
+    "dictionary.set": {
+      "request_id": true,
+      "handler": "ra_core.search.dictionary"
+    },
+    "document.commit": {
+      "request_id": true,
+      "handler": "ra_core.documents.commit"
+    },
+    "document.get": {
+      "request_id": false,
+      "handler": "ra_core.documents.get"
+    },
+    "document.history": {
+      "request_id": false,
+      "handler": "ra_core.documents.history"
+    },
+    "document.list": {
+      "request_id": false,
+      "handler": "ra_core.documents.docs"
+    },
+    "document.page": {
+      "request_id": false,
+      "handler": "ra_core.documents.read_page"
+    },
+    "document.revise": {
+      "request_id": true,
+      "handler": "ra_core.documents.revise"
+    },
+    "document.sources": {
+      "request_id": false,
+      "handler": "ra_core.documents.sources"
+    },
+    "document.update_meta": {
+      "request_id": true,
+      "handler": "ra_core.documents.update_meta"
+    },
+    "evidence.impact": {
+      "request_id": false,
+      "handler": "ra_core.evidence.impact"
+    },
+    "evidence.summary": {
+      "request_id": false,
+      "handler": "ra_core.evidence.summary"
+    },
+    "evidence.trace": {
+      "request_id": false,
+      "handler": "ra_core.evidence.trace"
+    },
+    "export.create": {
+      "request_id": true,
+      "handler": "ra_core.exports.export"
+    },
+    "identity.candidates": {
+      "request_id": false,
+      "handler": "ra_core.records.candidates"
+    },
+    "identity.merge": {
+      "request_id": true,
+      "handler": "ra_core.records.merge"
+    },
+    "identity.resolve": {
+      "request_id": false,
+      "handler": "ra_core.records.identity"
+    },
+    "identity.undo": {
+      "request_id": true,
+      "handler": "ra_core.records.undo"
+    },
+    "privacy.check": {
+      "request_id": false,
+      "handler": "ra_core.exports.privacy"
+    },
+    "privacy.history": {
+      "request_id": false,
+      "handler": "ra_core.documents.access_history"
+    },
+    "privacy.update": {
+      "request_id": true,
+      "handler": "ra_core.documents.change_access"
+    },
+    "record.delete": {
+      "request_id": true,
+      "handler": "ra_core.records.delete"
+    },
+    "record.get": {
+      "request_id": false,
+      "handler": "ra_core.records.get"
+    },
+    "record.history": {
+      "request_id": false,
+      "handler": "ra_core.records.history"
+    },
+    "record.identify": {
+      "request_id": false,
+      "handler": "ra_core.records.identify"
+    },
+    "record.list": {
+      "request_id": false,
+      "handler": "ra_core.records.records"
+    },
+    "record.related": {
+      "request_id": false,
+      "handler": "ra_core.records.related"
+    },
+    "record.restore": {
+      "request_id": true,
+      "handler": "ra_core.records.restore"
+    },
+    "record.save": {
+      "request_id": true,
+      "handler": "ra_core.records.save"
+    },
+    "review.list": {
+      "request_id": false,
+      "handler": "ra_core.evidence.reviews"
+    },
+    "review.resolve": {
+      "request_id": true,
+      "handler": "ra_core.evidence.complete"
+    },
+    "search": {
+      "request_id": false,
+      "handler": "ra_core.search.search"
+    },
+    "search.cross_page": {
+      "request_id": false,
+      "handler": "ra_core.search.cross_page"
+    },
+    "search.rebuild": {
+      "request_id": true,
+      "handler": "ra_core.search.rebuild"
+    },
+    "source.link": {
+      "request_id": true,
+      "handler": "ra_core.evidence.source_link"
+    },
+    "source.list": {
+      "request_id": false,
+      "handler": "ra_core.evidence.sources"
+    },
+    "source.unlink": {
+      "request_id": true,
+      "handler": "ra_core.evidence.remove_link"
+    },
+    "system.info": {
+      "request_id": false,
+      "handler": "ra_core.api.info"
+    },
+    "system.integrity": {
+      "request_id": false,
+      "handler": "ra_core.backup.integrity"
+    },
+    "system.log": {
+      "request_id": false,
+      "handler": "ra_core.api.log"
+    }
+  },
+  "engine": {
+    "document.correct": "documents.correct",
+    "document.ingest": "documents.ingest",
+    "document.ocr": "ocr.recognize",
+    "engine.info": "info",
+    "research.analyze": "analysis.analyze",
+    "research.ask": "research.ask",
+    "research.compare": "analysis.compare",
+    "research.extract": "extract.extract",
+    "source.fetch": "sources.fetch",
+    "task.batch": "tasks.batch",
+    "task.scheduled": "tasks.scheduled",
+    "task.status": "tasks.status",
+    "template.read": "templates.read",
+    "text.normalize": "language.normalize"
+  },
+  "analysis": [
+    "alias_candidates",
+    "citation_network",
+    "claim_conflicts",
+    "concept_evolution",
+    "cooccurrence",
+    "corrections",
+    "document_variants",
+    "duplicate_text",
+    "event_overlap",
+    "financial_comparison",
+    "key_passages",
+    "kwic",
+    "market_concentration",
+    "network",
+    "ngram",
+    "ownership_snapshot",
+    "patent_families",
+    "phrase_search",
+    "policy_diff",
+    "policy_process",
+    "provenance",
+    "related_transactions",
+    "sensitivity",
+    "shared_sources",
+    "shared_tenures",
+    "similar_passages",
+    "source_clusters",
+    "statement_comparison",
+    "statistics",
+    "technology_stages",
+    "timeline",
+    "translation_alignment",
+    "version_history",
+    "word_frequency"
+  ]
+}

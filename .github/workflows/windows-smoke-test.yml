@@ -1,0 +1,23 @@
+name: Windows smoke
+on:
+  workflow_call:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  clean:
+    if: github.event.repository.private == true
+    runs-on: windows-2022
+    timeout-minutes: 35
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-x64
+          path: received
+      - shell: pwsh
+        run: ./received/smoke-test.ps1 -Results "$env:RUNNER_TEMP/AtlasResults"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-smoke
+          path: ${{ runner.temp }}/AtlasResults

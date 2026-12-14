@@ -1,0 +1,33 @@
+QMainWindow, QWidget { background-color: @0; color: @3; selection-color: @3; selection-background-color: @5; }
+QToolBar, QMenuBar, QMenu, QStatusBar { background: @1; border: 0; padding: 3px; spacing: 5px; }
+QMenu::item, QMenuBar::item { padding: 5px 12px; }
+QMenu::item:selected, QMenuBar::item:selected { background: @5; }
+QDockWidget::title, QHeaderView::section { color: @3; background: @2; padding: 7px; border: none; border-bottom: 1px solid @4; border-right: 1px solid @4; text-align: left; font-weight: 600; }
+QLabel { background: transparent; padding: 2px; }
+QLabel#pageTitle { font-size: 15pt; font-weight: 600; padding-bottom: 4px; }
+QLabel#sectionTitle { font-weight: 600; padding: 5px; }
+QLabel#pageFeedback { background: @8; border-radius: 4px; padding: 5px; }
+QLabel[bad=true], QPushButton[role=danger] { color: @7; }
+QLineEdit, QPlainTextEdit, QTextEdit, QSpinBox, QComboBox, QTreeWidget, QTableView, QListView, QGraphicsView {
+    background: @1; alternate-background-color: @2; border: 1px solid @4; border-radius: 4px; padding: 4px;
+}
+QLineEdit, QSpinBox, QComboBox { min-height: 22px; }
+QLineEdit#globalQuery { padding: 6px 10px; min-width: 125px; }
+QPlainTextEdit#pageText { padding: 15px; }
+QPushButton, QToolButton { border: 1px solid @4; border-radius: 4px; background: @1; padding: 5px 10px; min-height: 20px; }
+QPushButton:hover, QToolButton:hover, QTreeView::item:hover { background: @8; }
+QPushButton[role=primary] { color: white; background: @6; border-color: @6; }
+QPushButton[role=primary]:hover { background: #197780; }
+QPushButton:pressed { background: @5; }
+QPushButton:disabled, QLineEdit:disabled, QComboBox:disabled { color: #879398; background: @2; }
+QLineEdit:focus, QPlainTextEdit:focus, QPushButton:focus, QComboBox:focus { border: 1px solid #318d9b; }
+QTreeView::item { padding: 5px 3px; }
+QTreeView::item:selected, QTableView::item:selected, QListView::item:selected { color: @3; background: @5; }
+QTableView::item { padding: 2px 4px; border-bottom: 1px solid @4; }
+QTabWidget::pane { border: 1px solid @4; }
+QTabBar::tab { padding: 7px 11px; background: @2; border-bottom: 2px solid @4; }
+QTabBar::tab:selected { background: @1; border-bottom-color: #248592; }
+QProgressBar { border: 1px solid @4; text-align: center; }
+QProgressBar::chunk { background-color: #40a999; }
+QSplitter::handle { background: @4; width: 3px; height: 3px; }
+QToolTip { background: @1; color: @3; padding: 5px; border: 1px solid @4; }

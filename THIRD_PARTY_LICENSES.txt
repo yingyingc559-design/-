@@ -1,0 +1,48 @@
+Research Atlas 1.0.0b1   第三方依赖及许可索引
+此源码包只分发项目源码、模板及许可说明。依赖通过锁文件安装，平台特有文件以安装介质为准。
+PyMuPDF / MuPDF 采用 AGPL 或商业许可。对外分发前应核实整个组合软件的许可兼容性、对应源码提供及所需授权。
+PySide6 / Qt 动态库按模块核查 LGPL / GPL / 商业许可，保留替换能力、声明和适用源码获取方式。
+CPython 为 PSF License，SQLite 核心为公有领域。Inno Setup、Tesseract 及语言包另行安装，适用各自许可。
+https://www.python.org/psf/license/  https://sqlite.org/copyright.html  https://www.qt.io/licensing/
+https://pymupdf.readthedocs.io/en/latest/about.html  https://jrsoftware.org/isinfo.php
+用户提供 A/B/C 源码。本次仅按授权私下交付，未获公开再许可。
+
+altgraph 0.17.5    MIT    https://pypi.org/project/altgraph/0.17.5/
+anyio 4.16.0    MIT    https://pypi.org/project/anyio/4.16.0/
+certifi 2026.11.20    MPL-2.0    https://pypi.org/project/certifi/2026.11.20/
+charset-normalizer 3.5.3    MIT    https://pypi.org/project/charset-normalizer/3.5.3/
+colorama==0.4.6 ; sys_platform == 'win32'   平台依赖，安装前检查 https://pypi.org/project/colorama/
+defusedxml 0.7.1    PSFL    https://pypi.org/project/defusedxml/0.7.1/
+et-xmlfile 2.0.0    MIT    https://pypi.org/project/et-xmlfile/2.0.0/
+h11 0.16.0    MIT    https://pypi.org/project/h11/0.16.0/
+httpcore 1.0.9    BSD-3-Clause    https://pypi.org/project/httpcore/1.0.9/
+httpx 0.29.0    BSD-3-Clause    https://pypi.org/project/httpx/0.29.0/
+idna 3.22    BSD-3-Clause    https://pypi.org/project/idna/3.22/
+iniconfig 2.3.1    MIT    https://pypi.org/project/iniconfig/2.3.1/
+lxml 6.2.1    BSD-3-Clause    https://pypi.org/project/lxml/6.2.1/
+macholib==1.16.4 ; sys_platform == 'darwin'   平台依赖，安装前检查 https://pypi.org/project/macholib/
+networkx 3.7    BSD-3-Clause    https://pypi.org/project/networkx/3.7/
+opencc-python-reimplemented 0.1.7    Apache License    https://pypi.org/project/opencc-python-reimplemented/0.1.7/
+openpyxl 3.1.5    MIT    https://pypi.org/project/openpyxl/3.1.5/
+packaging 26.4    Apache-2.0 OR BSD-2-Clause    https://pypi.org/project/packaging/26.4/
+pefile==2024.8.26 ; sys_platform == 'win32'   平台依赖，安装前检查 https://pypi.org/project/pefile/
+pillow 13.0.0    MIT-CMU    https://pypi.org/project/pillow/13.0.0/
+pluggy 1.7.0    MIT    https://pypi.org/project/pluggy/1.7.0/
+psutil 7.2.2    BSD-3-Clause    https://pypi.org/project/psutil/7.2.2/
+pygments 2.21.0    BSD-2-Clause    https://pypi.org/project/pygments/2.21.0/
+pyinstaller 6.22.3    GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)    https://pypi.org/project/pyinstaller/6.22.3/
+pyinstaller-hooks-contrib 2026.11    License :: OSI Approved :: Apache Software License, License :: OSI Approved :: GNU General Public License v2 (GPLv2)    https://pypi.org/project/pyinstaller-hooks-contrib/2026.11/
+pymupdf 1.28.2    Dual Licensed - GNU AFFERO GPL 3.0 or Artifex Commercial License    https://pypi.org/project/pymupdf/1.28.2/
+pyside6 6.10.3    LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only    https://pypi.org/project/pyside6/6.10.3/
+pyside6-addons 6.10.3    LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only    https://pypi.org/project/pyside6-addons/6.10.3/
+pyside6-essentials 6.10.3    LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only    https://pypi.org/project/pyside6-essentials/6.10.3/
+pytest 8.4.2    MIT    https://pypi.org/project/pytest/8.4.2/
+pytest-qt 4.5.0    MIT    https://pypi.org/project/pytest-qt/4.5.0/
+python-docx 1.2.0    MIT    https://pypi.org/project/python-docx/1.2.0/
+pywin32-ctypes==0.2.3 ; sys_platform == 'win32'   平台依赖，安装前检查 https://pypi.org/project/pywin32-ctypes/
+pyyaml 6.0.4    MIT    https://pypi.org/project/pyyaml/6.0.4/
+regex 2026.12.10    Apache-2.0 AND CNRI-Python    https://pypi.org/project/regex/2026.12.10/
+ruff 0.17.7    MIT    https://pypi.org/project/ruff/0.17.7/
+setuptools 84.2.1    MIT    https://pypi.org/project/setuptools/84.2.1/
+shiboken6 6.10.3    LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only    https://pypi.org/project/shiboken6/6.10.3/
+typing-extensions 4.16.0    PSF-2.0    https://pypi.org/project/typing-extensions/4.16.0/

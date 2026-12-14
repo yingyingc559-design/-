@@ -1,0 +1,54 @@
+{
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "platform": "Linux x86_64",
+  "documents": 100,
+  "pages": 2000,
+  "repeat": 5,
+  "characters": 1837023,
+  "search": [
+    {
+      "q": "独有词",
+      "mode": "all",
+      "total": 1,
+      "median_ms": 3.32,
+      "max_ms": 7.66
+    },
+    {
+      "q": "法",
+      "mode": "exact",
+      "total": 400,
+      "median_ms": 13.45,
+      "max_ms": 19.24
+    },
+    {
+      "q": "公法",
+      "mode": "exact",
+      "total": 400,
+      "median_ms": 12.93,
+      "max_ms": 22.63
+    },
+    {
+      "q": "公法 case",
+      "mode": "all",
+      "total": 800,
+      "median_ms": 55.89,
+      "max_ms": 71.52
+    },
+    {
+      "q": "Atlas",
+      "mode": "exact",
+      "total": 36000,
+      "median_ms": 126.96,
+      "max_ms": 156.78
+    },
+    {
+      "q": "无此字串",
+      "mode": "exact",
+      "total": 0,
+      "median_ms": 0.91,
+      "max_ms": 3.04
+    }
+  ],
+  "import_s": 4.464
+}

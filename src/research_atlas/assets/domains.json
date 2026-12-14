@@ -1,0 +1,897 @@
+{
+  "case": [
+    {
+      "category": "指控",
+      "statement": "虚构案件甲 · 指控",
+      "effect": "待审"
+    },
+    {
+      "category": "否认",
+      "statement": "虚构案件甲 · 否认",
+      "effect": "抗辩"
+    },
+    {
+      "category": "原审认定",
+      "statement": "虚构案件甲 · 原审认定",
+      "effect": "已撤销"
+    },
+    {
+      "category": "裁判撤销",
+      "statement": "虚构案件甲 · 裁判撤销",
+      "effect": "撤销"
+    },
+    {
+      "category": "最终裁判",
+      "statement": "虚构案件甲 · 最终裁判",
+      "effect": "生效"
+    }
+  ],
+  "person": [
+    {
+      "type": "person",
+      "aliases": [
+        "甲某",
+        "Person A",
+        "甲さん"
+      ],
+      "office": "馆员",
+      "when": {
+        "raw": "1910年",
+        "calendar": "gregorian",
+        "lo": [
+          1910,
+          1,
+          1
+        ],
+        "hi": [
+          1910,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1912年",
+        "calendar": "gregorian",
+        "lo": [
+          1912,
+          1,
+          1
+        ],
+        "hi": [
+          1912,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "person",
+      "aliases": [
+        "Person B"
+      ]
+    }
+  ],
+  "enterprise": [
+    {
+      "category": "更名",
+      "legal_name": "合成乙社",
+      "when": {
+        "raw": "1909年",
+        "calendar": "gregorian",
+        "lo": [
+          1909,
+          1,
+          1
+        ],
+        "hi": [
+          1909,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "category": "股权",
+      "company": "乙社",
+      "holder": "甲社",
+      "stake": "33",
+      "vote": "46",
+      "when": {
+        "raw": "1910年",
+        "calendar": "gregorian",
+        "lo": [
+          1910,
+          1,
+          1
+        ],
+        "hi": [
+          1910,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1912年",
+        "calendar": "gregorian",
+        "lo": [
+          1912,
+          1,
+          1
+        ],
+        "hi": [
+          1912,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "category": "股权",
+      "company": "乙社",
+      "holder": "甲社",
+      "stake": "48",
+      "vote": "51",
+      "when": {
+        "raw": "1913年",
+        "calendar": "gregorian",
+        "lo": [
+          1913,
+          1,
+          1
+        ],
+        "hi": [
+          1913,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1916年",
+        "calendar": "gregorian",
+        "lo": [
+          1916,
+          1,
+          1
+        ],
+        "hi": [
+          1916,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "category": "董事",
+      "office": "甲",
+      "when": {
+        "raw": "1910年",
+        "calendar": "gregorian",
+        "lo": [
+          1910,
+          1,
+          1
+        ],
+        "hi": [
+          1910,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1914年",
+        "calendar": "gregorian",
+        "lo": [
+          1914,
+          1,
+          1
+        ],
+        "hi": [
+          1914,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ],
+  "history": [
+    {
+      "category": "历史事件",
+      "when": {
+        "raw": "宣统二年前后",
+        "calendar": "gregorian",
+        "lo": [
+          1908,
+          1,
+          1
+        ],
+        "hi": [
+          1912,
+          12,
+          31
+        ],
+        "precision": "approx"
+      },
+      "recorded_at": {
+        "raw": "1911年",
+        "calendar": "gregorian",
+        "lo": [
+          1911,
+          1,
+          1
+        ],
+        "hi": [
+          1911,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "public_at": {
+        "raw": "1980年",
+        "calendar": "gregorian",
+        "lo": [
+          1980,
+          1,
+          1
+        ],
+        "hi": [
+          1980,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "category": "同期事件",
+      "when": {
+        "raw": "1911年",
+        "calendar": "gregorian",
+        "lo": [
+          1911,
+          1,
+          1
+        ],
+        "hi": [
+          1911,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "public_at": {
+        "raw": "1911年",
+        "calendar": "gregorian",
+        "lo": [
+          1911,
+          1,
+          1
+        ],
+        "hi": [
+          1911,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ],
+  "news": [
+    {
+      "category": "初始报道",
+      "source_group": "原稿01",
+      "version": "0",
+      "publisher": "来源0",
+      "correction": false
+    },
+    {
+      "category": "转载",
+      "source_group": "原稿01",
+      "version": "1",
+      "publisher": "来源1",
+      "correction": false
+    },
+    {
+      "category": "转载",
+      "source_group": "原稿01",
+      "version": "2",
+      "publisher": "来源2",
+      "correction": false
+    },
+    {
+      "category": "转载",
+      "source_group": "原稿01",
+      "version": "3",
+      "publisher": "来源3",
+      "correction": false
+    },
+    {
+      "category": "更正",
+      "source_group": "原稿01",
+      "version": "4",
+      "publisher": "来源4",
+      "correction": true
+    }
+  ],
+  "tech": [
+    {
+      "type": "technology",
+      "category": "论文"
+    },
+    {
+      "type": "technology",
+      "category": "专利",
+      "patent": "P1",
+      "family_id": "F1"
+    },
+    {
+      "type": "technology",
+      "category": "专利",
+      "patent": "P2",
+      "family_id": "F1"
+    },
+    {
+      "type": "technology",
+      "category": "原型"
+    },
+    {
+      "type": "technology",
+      "category": "商业化"
+    }
+  ],
+  "business": [
+    {
+      "name": "EPS",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "value": "11.89",
+      "currency": "USD",
+      "unit": "每股",
+      "basis": "拆股前",
+      "reported_at": {
+        "raw": "2021年",
+        "calendar": "gregorian",
+        "lo": [
+          2021,
+          1,
+          1
+        ],
+        "hi": [
+          2021,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "name": "EPS",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "value": "2.97",
+      "currency": "USD",
+      "unit": "每股",
+      "basis": "拆股后",
+      "reported_at": {
+        "raw": "2022年",
+        "calendar": "gregorian",
+        "lo": [
+          2022,
+          1,
+          1
+        ],
+        "hi": [
+          2022,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ],
+  "politics": [
+    {
+      "name": "合成项目",
+      "phase": "法案",
+      "policy": "P1",
+      "category": "法案",
+      "value": null,
+      "unit": "元",
+      "currency": "CNY",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "name": "合成项目",
+      "phase": "修正案",
+      "policy": "P1",
+      "category": "修正案",
+      "value": null,
+      "unit": "元",
+      "currency": "CNY",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "name": "合成项目",
+      "phase": "通过",
+      "policy": "P1",
+      "category": "通过",
+      "value": null,
+      "unit": "元",
+      "currency": "CNY",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "name": "合成项目",
+      "phase": "拨款",
+      "policy": "P1",
+      "category": "拨款",
+      "value": "100",
+      "unit": "元",
+      "currency": "CNY",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "name": "合成项目",
+      "phase": "实际支出",
+      "policy": "P1",
+      "category": "实际支出",
+      "value": "60",
+      "unit": "元",
+      "currency": "CNY",
+      "period": {
+        "raw": "2020年",
+        "calendar": "gregorian",
+        "lo": [
+          2020,
+          1,
+          1
+        ],
+        "hi": [
+          2020,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ],
+  "religion": [
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "抄本甲",
+      "reading": "文甲",
+      "stage": "抄本甲",
+      "when": {
+        "raw": "1800年",
+        "calendar": "gregorian",
+        "lo": [
+          1800,
+          1,
+          1
+        ],
+        "hi": [
+          1800,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "抄本乙",
+      "reading": "文乙",
+      "stage": "抄本乙",
+      "when": {
+        "raw": "1801年",
+        "calendar": "gregorian",
+        "lo": [
+          1801,
+          1,
+          1
+        ],
+        "hi": [
+          1801,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "译法甲",
+      "reading": "译文甲",
+      "stage": "译法甲",
+      "when": {
+        "raw": "1802年",
+        "calendar": "gregorian",
+        "lo": [
+          1802,
+          1,
+          1
+        ],
+        "hi": [
+          1802,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "译法乙",
+      "reading": "译文乙",
+      "stage": "译法乙",
+      "when": {
+        "raw": "1803年",
+        "calendar": "gregorian",
+        "lo": [
+          1803,
+          1,
+          1
+        ],
+        "hi": [
+          1803,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "会议定式",
+      "reading": "共议",
+      "stage": "会议定式",
+      "when": {
+        "raw": "1804年",
+        "calendar": "gregorian",
+        "lo": [
+          1804,
+          1,
+          1
+        ],
+        "hi": [
+          1804,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "work",
+      "passage": "第一节",
+      "witness": "后世接受",
+      "reading": "引用",
+      "stage": "后世接受",
+      "when": {
+        "raw": "1805年",
+        "calendar": "gregorian",
+        "lo": [
+          1805,
+          1,
+          1
+        ],
+        "hi": [
+          1805,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ],
+  "arts": [
+    {
+      "work": "合成画作",
+      "category": "递藏",
+      "owner": "甲馆",
+      "when": {
+        "raw": "1900年",
+        "calendar": "gregorian",
+        "lo": [
+          1900,
+          1,
+          1
+        ],
+        "hi": [
+          1900,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1901年",
+        "calendar": "gregorian",
+        "lo": [
+          1901,
+          1,
+          1
+        ],
+        "hi": [
+          1901,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "attribution": "甲"
+    },
+    {
+      "work": "合成画作",
+      "category": "借展",
+      "owner": null,
+      "when": {
+        "raw": "1901年",
+        "calendar": "gregorian",
+        "lo": [
+          1901,
+          1,
+          1
+        ],
+        "hi": [
+          1901,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1902年",
+        "calendar": "gregorian",
+        "lo": [
+          1902,
+          1,
+          1
+        ],
+        "hi": [
+          1902,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "attribution": "甲"
+    },
+    {
+      "work": "合成画作",
+      "category": "所有权转移",
+      "owner": "乙馆",
+      "when": {
+        "raw": "1906年",
+        "calendar": "gregorian",
+        "lo": [
+          1906,
+          1,
+          1
+        ],
+        "hi": [
+          1906,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1907年",
+        "calendar": "gregorian",
+        "lo": [
+          1907,
+          1,
+          1
+        ],
+        "hi": [
+          1907,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "attribution": "甲"
+    },
+    {
+      "work": "合成画作",
+      "category": "归属变化",
+      "owner": null,
+      "when": {
+        "raw": "1910年",
+        "calendar": "gregorian",
+        "lo": [
+          1910,
+          1,
+          1
+        ],
+        "hi": [
+          1910,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "until": {
+        "raw": "1911年",
+        "calendar": "gregorian",
+        "lo": [
+          1911,
+          1,
+          1
+        ],
+        "hi": [
+          1911,
+          12,
+          31
+        ],
+        "precision": "year"
+      },
+      "attribution": "乙"
+    }
+  ],
+  "thought": [
+    {
+      "type": "concept",
+      "term": "democracy",
+      "lemma": "democracy",
+      "sense": "制度",
+      "scope": "合成文献集",
+      "when": {
+        "raw": "1800年",
+        "calendar": "gregorian",
+        "lo": [
+          1800,
+          1,
+          1
+        ],
+        "hi": [
+          1800,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "concept",
+      "term": "democracies",
+      "lemma": "democracy",
+      "sense": "制度",
+      "scope": "合成文献集",
+      "when": {
+        "raw": "1801年",
+        "calendar": "gregorian",
+        "lo": [
+          1801,
+          1,
+          1
+        ],
+        "hi": [
+          1801,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    },
+    {
+      "type": "concept",
+      "term": "democratic",
+      "lemma": "democracy",
+      "sense": "属性",
+      "scope": "合成文献集",
+      "when": {
+        "raw": "1802年",
+        "calendar": "gregorian",
+        "lo": [
+          1802,
+          1,
+          1
+        ],
+        "hi": [
+          1802,
+          12,
+          31
+        ],
+        "precision": "year"
+      }
+    }
+  ]
+}

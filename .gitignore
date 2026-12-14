@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+release/
+prior-release-*/
+reports/
+*.sqlite*
+*.env
+*.key
+*.pem
+AtlasData/
+*.log

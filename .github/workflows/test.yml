@@ -1,0 +1,42 @@
+name: Test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  suite:
+    if: github.event.repository.private == true
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 35
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONUTF8: "1"
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libdbus-1-3 tesseract-ocr fonts-noto-cjk
+      - run: python -m pip install -r requirements.lock
+      - if: runner.os == 'Linux'
+        run: |
+          python tools/b/tessdata.py "$RUNNER_TEMP/tessdata" eng chi_sim chi_tra chi_tra_vert jpn --download
+          echo "RA_TESSDATA=$RUNNER_TEMP/tessdata" >> "$GITHUB_ENV"
+      - run: python -m compileall -q src
+      - run: python -m ruff check src --select E9,F63,F7,F82
+      - run: python tools/check.py
+      - run: python tools/test.py
+      - run: python -m research_atlas --self-test --report reports/self-test.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tests-${{ matrix.os }}
+          path: reports/

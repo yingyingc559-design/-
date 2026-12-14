@@ -1,0 +1,348 @@
+{
+  "component": "B",
+  "component_name": "RA-Engine",
+  "product": "Research Atlas",
+  "contract_version": "RA/1.0",
+  "component_version": "1.0.0",
+  "python_version": "3.12 x64",
+  "entrypoints": [
+    "ra_engine.run"
+  ],
+  "entrypoint_signature": "run(op: str, payload: dict, *, core_call, progress, cancelled) -> dict",
+  "dependencies": {
+    "requirements-B.txt": [
+      "regex>=2024.11.6",
+      "networkx>=3.3,<4",
+      "opencc-python-reimplemented==0.1.7",
+      "defusedxml>=0.7.1",
+      "lxml>=5.3,<7",
+      "PyMuPDF>=1.25.5,<2",
+      "openpyxl>=3.1.5,<4",
+      "python-docx>=1.2,<2",
+      "charset-normalizer>=3.4,<4",
+      "httpx>=0.27,<1"
+    ],
+    "requirements-B-ocr.txt": [
+      "Pillow>=11.3,<14"
+    ],
+    "requirements-B-ai.txt": [],
+    "requirements-B-extra.txt": [
+      "pytest>=8.3,<10"
+    ]
+  },
+  "owned_paths": [
+    "src/ra_engine/",
+    "tests/b/",
+    "handoff/B/",
+    "fixtures/b/",
+    "tools/b/",
+    "requirements-B.txt",
+    "requirements-B-ocr.txt",
+    "requirements-B-ai.txt",
+    "requirements-B-extra.txt"
+  ],
+  "implemented_operations": [
+    "engine.info",
+    "document.ingest",
+    "document.ocr",
+    "document.correct",
+    "text.normalize",
+    "source.fetch",
+    "research.extract",
+    "research.ask",
+    "research.compare",
+    "research.analyze",
+    "task.batch",
+    "task.status",
+    "task.scheduled"
+  ],
+  "optional_features": {
+    "ocr": "Pillow + Tesseract 5 + traineddata",
+    "sources": "public HTTPS, explicit network opt-in",
+    "ai": "local or remote OpenAI-compatible Chat Completions; disabled by default",
+    "network_tests": "RA_LIVE_TEST=1"
+  },
+  "analysis_types": [
+    "alias_candidates",
+    "citation_network",
+    "claim_conflicts",
+    "concept_evolution",
+    "cooccurrence",
+    "corrections",
+    "document_variants",
+    "duplicate_text",
+    "event_overlap",
+    "financial_comparison",
+    "key_passages",
+    "kwic",
+    "market_concentration",
+    "network",
+    "ngram",
+    "ownership_snapshot",
+    "patent_families",
+    "phrase_search",
+    "policy_diff",
+    "policy_process",
+    "provenance",
+    "related_transactions",
+    "sensitivity",
+    "shared_sources",
+    "shared_tenures",
+    "similar_passages",
+    "source_clusters",
+    "statement_comparison",
+    "statistics",
+    "technology_stages",
+    "timeline",
+    "translation_alignment",
+    "version_history",
+    "word_frequency"
+  ],
+  "providers": [
+    "archive",
+    "artic",
+    "arxiv",
+    "atom",
+    "courtlistener",
+    "crossref",
+    "custom",
+    "europeana",
+    "gutenberg",
+    "loc",
+    "met",
+    "openalex",
+    "rss",
+    "sec",
+    "wikidata",
+    "worldbank"
+  ],
+  "parsers": [
+    "csv",
+    "docx",
+    "epub",
+    "htm",
+    "html",
+    "jpeg",
+    "jpg",
+    "json",
+    "markdown",
+    "md",
+    "pdf",
+    "png",
+    "tif",
+    "tiff",
+    "txt",
+    "xlsx",
+    "xml"
+  ],
+  "research_modes": [
+    "local",
+    "open",
+    "primary",
+    "historical",
+    "verify",
+    "counter",
+    "cross"
+  ],
+  "tests_passed": 129,
+  "tests_failed": 0,
+  "tests_not_run": 1,
+  "test_profile": "Debian 13 x86_64 CPython 3.12.14, offline pytest tests/b, Tesseract 5.5.0, five languages",
+  "tested_packages": [
+    "anyio==4.16.0",
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "defusedxml==0.7.1",
+    "et_xmlfile==2.0.0",
+    "h11==0.16.0",
+    "httpcore==1.0.9",
+    "httpx==0.29.0",
+    "idna==3.22",
+    "iniconfig==2.3.1",
+    "lxml==6.2.1",
+    "networkx==3.7",
+    "opencc-python-reimplemented==0.1.7",
+    "openpyxl==3.1.5",
+    "packaging==26.4",
+    "pillow==13.0.0",
+    "pluggy==1.7.0",
+    "Pygments==2.21.0",
+    "pymupdf==1.28.2",
+    "pytest==9.2.0",
+    "python-docx==1.2.0",
+    "regex==2026.12.10",
+    "typing_extensions==4.16.0"
+  ],
+  "test_exceptions": [
+    "test_live skipped in offline suite; separate Crossref trial passed after HTTP 429 retry delay"
+  ],
+  "known_issues": [
+    "Windows 10/11, A/C/D integration and real models unverified",
+    "Some discovery endpoints unavailable, rate-limited, disallowed by robots or require configuration",
+    "Heuristic extraction, matching, chronology, OCR segmentation and source clustering require review",
+    "No unrestricted generative answers or vector search",
+    "Whole-document commit, bounded working set, cooperative cancellation; see handoff/B/KNOWN_ISSUES.md"
+  ],
+  "files": [
+    {
+      "path": "fixtures/b/contract_sample.txt",
+      "sha256": "35ecc71751dba90c166520988b1bcf7b1e9bec1f8eb9284e978c6337caedbc37"
+    },
+    {
+      "path": "handoff/B/AI_SETUP.md",
+      "sha256": "3e0c4ee8ad6060ebcda1cc3491e3aaa9490ca8a157449dfdaa50866dcf1255b2"
+    },
+    {
+      "path": "handoff/B/ANALYSIS.md",
+      "sha256": "c11b3f11d4ad45e907df8b1c962dd9908f8c6e0b7dbc71e467cd1e9c86c5d3fb"
+    },
+    {
+      "path": "handoff/B/CONTRACT.md",
+      "sha256": "217c766f8078e0ca6d73bbc2a87e060b9094de2d0897642f463d7159431f1240"
+    },
+    {
+      "path": "handoff/B/EXTENSIONS.md",
+      "sha256": "f4f49b3a34b9f7ac917a84233b82a838d8bfffc09a611cbe57230049c63ece49"
+    },
+    {
+      "path": "handoff/B/INTEGRATION.md",
+      "sha256": "de588341defd1a2ff813af93732f662bc87fda5f4c1f99a757cd1d60997e5bbd"
+    },
+    {
+      "path": "handoff/B/KNOWN_ISSUES.md",
+      "sha256": "50ae9a894e7895cfbdd927d6411e79146586cf3ad88e0dc8116143cb5038b94d"
+    },
+    {
+      "path": "handoff/B/NEXT_STEPS.md",
+      "sha256": "3ee703a500b787a802027860da2481e340882138e4cfa6aebc6042d5e76647a9"
+    },
+    {
+      "path": "handoff/B/OCR_SETUP.md",
+      "sha256": "c440d516a667c5a418e6748fa77fd7d532113066f243ada428a91d6f205c1bb8"
+    },
+    {
+      "path": "handoff/B/PARSERS.md",
+      "sha256": "12d4ef0f2124cb9bca5c4ca46411c4bc7c6537dc713270cb798f7b10ac04a0d7"
+    },
+    {
+      "path": "handoff/B/PROGRESS.md",
+      "sha256": "60ab8af3402ba4af8e5d9649d67f0ff2a71f69d897a244455ec6d7961ac2a94c"
+    },
+    {
+      "path": "handoff/B/README.md",
+      "sha256": "8799b1aeb0e7e56b9b019aeb14215d247316269b9a0c771994d813ffd1dd854e"
+    },
+    {
+      "path": "handoff/B/SOURCES.md",
+      "sha256": "11dd7152dd89f598181762498e2420cc8fcf08f713427b8d2f007a38a5fa6689"
+    },
+    {
+      "path": "handoff/B/TEST_REPORT.md",
+      "sha256": "50f6fedcdd0e5656a85a323147d08daf5e09d1fbd749ee45a5f3880c50ac8232"
+    },
+    {
+      "path": "requirements-B-ai.txt",
+      "sha256": "355ddcc8d3259cf0d831e74eca23dd6b677e17a0f57b0d77d29643aefdbd49e9"
+    },
+    {
+      "path": "requirements-B-extra.txt",
+      "sha256": "b8abe3dded025ee4f6676554cea66de39bc1b6e07816b1f074ffc5ed9a9a649c"
+    },
+    {
+      "path": "requirements-B-ocr.txt",
+      "sha256": "40b2afdefa61e053ae0952412a8e5182bea48e74ad8040c131b7dbb5bfc474bf"
+    },
+    {
+      "path": "requirements-B.txt",
+      "sha256": "17a05c3ef03b3c2617551bc1ea59eb0129d5ae7ddf0557445c546797ef8001ba"
+    },
+    {
+      "path": "src/ra_engine/__init__.py",
+      "sha256": "ed25798213119003d9acc89f09c913e600dbe10b176ef5bb7f2c816ed7a0ce8f"
+    },
+    {
+      "path": "src/ra_engine/analysis.py",
+      "sha256": "7fc00ac37daa2dc7a9d72cb0a3617a99b51179888634ceb79d0c3ad2839518f1"
+    },
+    {
+      "path": "src/ra_engine/base.py",
+      "sha256": "aa35770717603ccc299ff7459c4c3637d6229f7e08fa00eccd80d5428dd02e85"
+    },
+    {
+      "path": "src/ra_engine/documents.py",
+      "sha256": "fdf8088893e6239d0b38c3694f09d27a4b3b9374604890b449e3d3c1077afe60"
+    },
+    {
+      "path": "src/ra_engine/extract.py",
+      "sha256": "8d5592d52bedfb33bb20fc786412b31d924e642d5bc42b5b84f502e4a2a3bac5"
+    },
+    {
+      "path": "src/ra_engine/language.py",
+      "sha256": "8f6d993d67cce5cc391e0129648466a42fd8d97304d70704a0a93d89aaa2e66a"
+    },
+    {
+      "path": "src/ra_engine/models.py",
+      "sha256": "728021a810b12bbe541eae563807c359c32267265ee82d25d08380c7b6db81eb"
+    },
+    {
+      "path": "src/ra_engine/ocr.py",
+      "sha256": "f6d696339d2985a4daf5a9768a6539db971d4d5634c1476bacc284d79be0a741"
+    },
+    {
+      "path": "src/ra_engine/research.py",
+      "sha256": "79c0e76a9752e5fcacceadf7afa2883d977360b513ea21fcbcafe8cd28e6498b"
+    },
+    {
+      "path": "src/ra_engine/sources.py",
+      "sha256": "4c73fa4d409e904127f1ebb34bced83fc9e5e488bd36e997640255d58fe5f457"
+    },
+    {
+      "path": "src/ra_engine/tasks.py",
+      "sha256": "a7908ddbb90efcdef08aea1931cadff4efcb3d459aeeff608c01b602b927c27d"
+    },
+    {
+      "path": "tests/b/conftest.py",
+      "sha256": "9fa8a54fc434c92d8c092c09fcc3825c61ec0fcbd904b4182f067e0d390dd2e3"
+    },
+    {
+      "path": "tests/b/test_analysis.py",
+      "sha256": "06e6b84d34cfc36f591bf3d090a8379a41c2985a988f5f4cd26c4727612b395c"
+    },
+    {
+      "path": "tests/b/test_api.py",
+      "sha256": "b3d0f5ee00cfb96b79bf8adcb48e7ab004ad067f45f2d3cd2cc795c6aeb37780"
+    },
+    {
+      "path": "tests/b/test_documents.py",
+      "sha256": "ca9e443053942146fe0219a12184b3d1e9f99c89c8aff4add027bff16e44e143"
+    },
+    {
+      "path": "tests/b/test_language.py",
+      "sha256": "20fbbc193015e929ca63b63a3330060548e39ba2763170d49370c6f9ff053812"
+    },
+    {
+      "path": "tests/b/test_research.py",
+      "sha256": "6edf17ac853ed53a75adc04282eb9202e1c1888e4bc8606134bebfa2c4df01ce"
+    },
+    {
+      "path": "tests/b/test_sources.py",
+      "sha256": "305507cf270dd36b253507b0217917166fd516321c53577e77751e5d97bdb380"
+    },
+    {
+      "path": "tests/b/test_tasks.py",
+      "sha256": "3abd34ccfe2b946739b18041562bae20b2c114857b7e6b2a6138622c9851be45"
+    },
+    {
+      "path": "tools/b/diagnose.py",
+      "sha256": "330d0dd6a6eca058ea5c47286c46af1154725e3449ef335112b9bfb45050e25f"
+    },
+    {
+      "path": "tools/b/tessdata.py",
+      "sha256": "58da79cec9b51a1f4ebdac06b5077ce00c2898d9b08379935d9740e097c42ef4"
+    },
+    {
+      "path": "tools/b/verify.py",
+      "sha256": "91a33a303e93abd08a3b7b7ebeccda08fd3e9ec6736426f3aef25022e222ddd4"
+    }
+  ]
+}
